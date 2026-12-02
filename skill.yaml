@@ -1,0 +1,5 @@
+name: thumbnail_scorecard
+title: Thumbnail Scorecard
+description: Batch-score a folder of YouTube thumbnail variants offline with a transparent PIL rubric (contrast, saturation, brightness, small-size legibility, clutter, spec), rank them, and render a contact sheet at real display sizes.
+category: Media and creation
+include_in_prompt: false
